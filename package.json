@@ -2,7 +2,7 @@
   "name": "BitKeep Swap",
   "devDependencies": {
     "@nomicfoundation/hardhat-chai-matchers": "^1.0.3",
-    "@nomicfoundation/hardhat-toolbox": "^1.0.2",
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
     "hardhat": "^2.10.1"
   },
   "dependencies": {
